@@ -1,0 +1,54 @@
+/* ========================================
+   ORBIT - FUTURE TRAJECTORY
+======================================== */
+.trajectory-hero{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;overflow:hidden;margin:8px 0 28px;padding:38px;border:1px solid rgba(130,159,255,.2);border-radius:18px;background:radial-gradient(circle at 85% 20%,rgba(103,126,255,.2),transparent 34%),linear-gradient(120deg,#172747,#151d36)}
+.trajectory-hero h1{margin:14px 0;font-family:"Space Grotesk",sans-serif;font-size:clamp(30px,4vw,46px);line-height:1.15;color:#edf2ff}
+.trajectory-hero h1 span{color:#91a8ff}
+.trajectory-hero p{max-width:650px;color:#aebbd6;line-height:1.8;font-size:14px}
+.trajectory-hero-mark{display:grid;place-items:center;flex:0 0 105px;width:105px;height:105px;border:1px solid rgba(145,168,255,.35);border-radius:50%;color:#9eafff;font-size:48px;box-shadow:0 0 45px rgba(110,137,255,.13),inset 0 0 25px rgba(110,137,255,.08)}
+.trajectory-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:22px}
+.trajectory-stats .stat-card{min-width:0}
+.trajectory-stats h2{margin:13px 0 5px;font-size:30px;color:#e8edff}
+.trajectory-intro{display:grid;grid-template-columns:minmax(180px,.7fr) 1.3fr;align-items:center;gap:25px;margin-bottom:34px;padding:25px}
+.trajectory-intro h2{margin-top:9px;font-size:22px}
+.trajectory-intro p{color:#aebbd6;font-size:13px;line-height:1.9}
+.trajectory-section-heading{display:flex;align-items:end;justify-content:space-between;margin:34px 0 15px}
+.trajectory-section-heading h2{margin:8px 0 5px;font-size:23px;color:#e8edff}
+.trajectory-section-heading p{color:#91a0bd;font-size:12px}
+.trajectory-form-panel{margin-bottom:15px;padding:22px}
+.trajectory-form{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:end}
+.trajectory-field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.trajectory-field-wide{grid-column:span 2}
+.trajectory-field label{color:#aebbd6;font-size:11px;font-weight:600;letter-spacing:.3px}
+.trajectory-field input,.trajectory-field select,.trajectory-field textarea{width:100%;min-width:0;padding:12px 13px;border:1px solid rgba(130,159,255,.2);border-radius:9px;background:#0e172a;color:#e5ebff;font:inherit;font-size:12px;outline:none}
+.trajectory-field input:focus,.trajectory-field select:focus,.trajectory-field textarea:focus{border-color:#829fff;box-shadow:0 0 0 3px rgba(130,159,255,.08)}
+.trajectory-field textarea{resize:vertical;line-height:1.6}
+.trajectory-form>.mission-submit{justify-self:start;min-height:40px}
+.trajectory-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:30px}
+.trajectory-card,.trajectory-log-card{min-width:0;padding:19px;border:1px solid rgba(130,159,255,.15);border-radius:13px;background:linear-gradient(145deg,rgba(24,37,65,.8),rgba(14,23,42,.9))}
+.trajectory-card.is-complete{border-color:rgba(100,190,155,.25);opacity:.82}
+.trajectory-card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.trajectory-tag{display:inline-flex;padding:5px 9px;border:1px solid rgba(130,159,255,.2);border-radius:20px;background:rgba(130,159,255,.08);color:#a9bcff;font-size:9px;font-weight:700;letter-spacing:.6px;text-transform:uppercase}
+.trajectory-card-status{color:#8291ad;font-size:9px;letter-spacing:.5px}
+.trajectory-card h3,.trajectory-log-card h3{margin:14px 0;color:#e6ecff;font-size:16px;overflow-wrap:anywhere}
+.trajectory-card-detail{margin:8px 0;color:#aab7d0;font-size:11px;line-height:1.6;overflow-wrap:anywhere}
+.trajectory-card-detail strong{color:#d9e2ff}
+.trajectory-card-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;padding-top:13px;border-top:1px solid rgba(130,159,255,.1)}
+.trajectory-action{padding:8px 11px;border:1px solid rgba(130,159,255,.2);border-radius:7px;background:rgba(130,159,255,.08);color:#bdcaff;font:inherit;font-size:10px;cursor:pointer;transition:.2s}
+.trajectory-action:hover{background:rgba(130,159,255,.17)}
+.trajectory-action.danger{border-color:rgba(255,125,140,.16);color:#e9a4ad;background:rgba(255,100,120,.05)}
+.trajectory-empty{grid-column:1/-1;padding:23px;border:1px dashed rgba(130,159,255,.2);border-radius:12px;text-align:center;color:#9eacc7}
+.trajectory-empty strong{color:#dbe4ff;font-size:13px}
+.trajectory-empty p{margin-top:8px;font-size:11px;line-height:1.6}
+.explorer-log-panel{padding:22px}
+.trajectory-log-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.trajectory-log-form>.mission-submit,.trajectory-feedback{grid-column:1/-1}
+.trajectory-feedback{color:#91a8ff;font-size:11px}
+.trajectory-log-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:22px}
+.trajectory-log-entry{margin-top:12px}
+.trajectory-log-entry strong{color:#b7c6ed;font-size:11px}
+.trajectory-log-entry p{margin-top:4px;color:#aab7d0;font-size:11px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
+.trajectory-log-card>.trajectory-action{margin-top:15px}
+.trajectory-footnote{margin:20px 0 8px;color:#7f8eaa;font-size:10px;text-align:center}
+@media(max-width:850px){.trajectory-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.trajectory-form{grid-template-columns:repeat(2,minmax(0,1fr))}.trajectory-intro{grid-template-columns:1fr}}
+@media(max-width:600px){.trajectory-hero{padding:24px}.trajectory-hero-mark{display:none}.trajectory-stats{gap:10px}.trajectory-stats .stat-card{padding:14px}.trajectory-stats h2{font-size:24px}.trajectory-card-grid,.trajectory-log-list{grid-template-columns:1fr}.trajectory-form,.trajectory-log-form{grid-template-columns:1fr}.trajectory-field-wide{grid-column:auto}.trajectory-form-panel,.explorer-log-panel{padding:16px}.trajectory-section-heading{margin-top:27px}}
