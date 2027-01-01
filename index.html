@@ -73,6 +73,7 @@
           >
             <span>✧</span> Thought Space
           </button>
+                  <button class="nav-item" data-page="trajectory"><span>✦</span> Future Trajectory</button>
         </nav>
 
         <div class="sidebar-bottom">
@@ -1186,11 +1187,63 @@
             ></div>
           </section>
         </section>
+
+        <!-- FUTURE TRAJECTORY -->
+        <section class="page" id="trajectory">
+          <div class="trajectory-hero">
+            <div><span class="eyebrow">ORBIT / FUTURE TRAJECTORY</span><h1>Design what <span>comes next.</span></h1><p>Your ambitions deserve more than a place in your head. Turn them into direction, evidence and progress.</p></div><div class="trajectory-hero-mark" aria-hidden="true">✦</div>
+          </div>
+          <div class="trajectory-stats">
+            <article class="stat-card"><span class="stat-label">ACTIVE GOALS</span><h2 id="trajectory-goal-count">0</h2><small>Things you're working towards</small></article>
+            <article class="stat-card"><span class="stat-label">SKILLS IN DEVELOPMENT</span><h2 id="trajectory-skill-count">0</h2><small>Capabilities you're building</small></article>
+            <article class="stat-card"><span class="stat-label">ACHIEVEMENTS</span><h2 id="trajectory-achievement-count">0</h2><small>Progress worth remembering</small></article>
+            <article class="stat-card"><span class="stat-label">FUTURE MILESTONES</span><h2 id="trajectory-milestone-count">0</h2><small>Destinations on your path</small></article>
+          </div>
+          <section class="trajectory-intro panel"><div><span class="eyebrow">YOUR NORTH STAR</span><h2>A future built deliberately.</h2></div><p>Define what matters, track the skills that move you forward, record the wins you earn and keep your long-term direction visible. Your trajectory is allowed to evolve as you do.</p></section>
+          <div class="trajectory-section-heading"><div><span class="eyebrow">01 / DIRECTION</span><h2>Personal goals</h2><p>Give your intentions a clear destination.</p></div></div>
+          <section class="trajectory-form-panel panel"><form id="trajectory-goal-form" class="trajectory-form">
+            <div class="trajectory-field"><label for="trajectory-goal-title">Goal</label><input id="trajectory-goal-title" maxlength="100" placeholder="What do you want to accomplish?" required></div>
+            <div class="trajectory-field"><label for="trajectory-goal-area">Area</label><select id="trajectory-goal-area"><option>Academic</option><option>Career</option><option>Personal</option><option>Financial</option><option>Creative</option><option>Other</option></select></div>
+            <div class="trajectory-field"><label for="trajectory-goal-date">Target date</label><input id="trajectory-goal-date" type="date"></div>
+            <div class="trajectory-field trajectory-field-wide"><label for="trajectory-goal-note">Why it matters / next step</label><input id="trajectory-goal-note" maxlength="180" placeholder="What will moving towards this goal look like?"></div><button class="mission-submit" type="submit">+ Add goal</button>
+          </form></section><div id="trajectory-goal-list" class="trajectory-card-grid"></div>
+          <div class="trajectory-section-heading"><div><span class="eyebrow">02 / CAPABILITY</span><h2>Skills in development</h2><p>Track the abilities you're deliberately strengthening.</p></div></div>
+          <section class="trajectory-form-panel panel"><form id="trajectory-skill-form" class="trajectory-form">
+            <div class="trajectory-field"><label for="trajectory-skill-title">Skill</label><input id="trajectory-skill-title" maxlength="80" placeholder="e.g. Machine learning" required></div>
+            <div class="trajectory-field"><label for="trajectory-skill-level">Current stage</label><select id="trajectory-skill-level"><option>Exploring</option><option>Beginner</option><option>Developing</option><option>Intermediate</option><option>Advanced</option></select></div>
+            <div class="trajectory-field"><label for="trajectory-skill-target">Next target</label><input id="trajectory-skill-target" maxlength="100" placeholder="e.g. Build a small project"></div>
+            <div class="trajectory-field trajectory-field-wide"><label for="trajectory-skill-note">Learning note</label><input id="trajectory-skill-note" maxlength="180" placeholder="Course, practice plan or resource..."></div><button class="mission-submit" type="submit">+ Add skill</button>
+          </form></section><div id="trajectory-skill-list" class="trajectory-card-grid"></div>
+          <div class="trajectory-section-heading"><div><span class="eyebrow">03 / PROOF OF GROWTH</span><h2>Achievements</h2><p>Keep a record of progress, wins and meaningful moments.</p></div></div>
+          <section class="trajectory-form-panel panel"><form id="trajectory-achievement-form" class="trajectory-form">
+            <div class="trajectory-field"><label for="trajectory-achievement-title">Achievement</label><input id="trajectory-achievement-title" maxlength="100" placeholder="What did you accomplish?" required></div>
+            <div class="trajectory-field"><label for="trajectory-achievement-date">Date</label><input id="trajectory-achievement-date" type="date" required></div>
+            <div class="trajectory-field trajectory-field-wide"><label for="trajectory-achievement-note">Details</label><input id="trajectory-achievement-note" maxlength="220" placeholder="Why is this milestone meaningful?"></div><button class="mission-submit" type="submit">+ Record achievement</button>
+          </form></section><div id="trajectory-achievement-list" class="trajectory-card-grid"></div>
+          <div class="trajectory-section-heading"><div><span class="eyebrow">04 / THE LONG VIEW</span><h2>Long-term milestones</h2><p>Map the bigger destinations you're moving towards.</p></div></div>
+          <section class="trajectory-form-panel panel"><form id="trajectory-milestone-form" class="trajectory-form">
+            <div class="trajectory-field"><label for="trajectory-milestone-title">Milestone</label><input id="trajectory-milestone-title" maxlength="100" placeholder="A future marker you want to reach" required></div>
+            <div class="trajectory-field"><label for="trajectory-milestone-area">Life area</label><select id="trajectory-milestone-area"><option>Education</option><option>Career</option><option>Personal growth</option><option>Financial</option><option>Impact</option><option>Other</option></select></div>
+            <div class="trajectory-field"><label for="trajectory-milestone-date">Target date</label><input id="trajectory-milestone-date" type="date"></div>
+            <div class="trajectory-field trajectory-field-wide"><label for="trajectory-milestone-note">What would reaching it mean?</label><input id="trajectory-milestone-note" maxlength="180" placeholder="Add context or the reason behind it..."></div><button class="mission-submit" type="submit">+ Add milestone</button>
+          </form></section><div id="trajectory-milestone-list" class="trajectory-card-grid"></div>
+          <div class="trajectory-section-heading"><div><span class="eyebrow">05 / WEEKLY REFLECTION</span><h2>Explorer's Log</h2><p>Notice what you're learning, overcoming and improving.</p></div></div>
+          <section class="panel explorer-log-panel"><form id="trajectory-log-form" class="trajectory-log-form">
+            <div class="trajectory-field"><label for="trajectory-log-learning">What did you learn?</label><textarea id="trajectory-log-learning" rows="3" maxlength="700" placeholder="New knowledge, skills or discoveries..."></textarea></div>
+            <div class="trajectory-field"><label for="trajectory-log-wins">What went well?</label><textarea id="trajectory-log-wins" rows="3" maxlength="700" placeholder="Progress, accomplishments or small wins..."></textarea></div>
+            <div class="trajectory-field"><label for="trajectory-log-challenges">What challenged you?</label><textarea id="trajectory-log-challenges" rows="3" maxlength="700" placeholder="Obstacles, mistakes or things you found difficult..."></textarea></div>
+            <div class="trajectory-field"><label for="trajectory-log-improvements">What will you improve next?</label><textarea id="trajectory-log-improvements" rows="3" maxlength="700" placeholder="One or two deliberate changes for the coming week..."></textarea></div>
+            <button class="mission-submit" type="submit">Save weekly reflection</button><p id="trajectory-log-feedback" class="trajectory-feedback" aria-live="polite"></p>
+          </form><div id="trajectory-log-list" class="trajectory-log-list"></div></section>
+          <p class="trajectory-footnote">Your trajectory is personal. Everything you add here is saved in this browser on this device.</p>
+        </section>
+
       </main>
     </div>
 
     <script src="script.js"></script>
     <script src="thought-space.js"></script>
     <script src="time-navigator.js"></script>
+    <script src="trajectory.js"></script>
   </body>
 </html>
