@@ -83,3 +83,36 @@ The live version is published with GitHub Pages from the repository's `main` bra
 ---
 
 Built as a personal software engineering project by [@awesome-7](https://github.com/awesome-7).
+
+## Screenshots
+
+### Dashboard
+The main ORBIT overview, including the welcome panel, progress cards, mission summary, quick access, and closing motivation panel.
+
+![Dashboard overview](assets/images/Screenshot%202027-01-01%20201225.png)
+![Dashboard lower section](assets/images/Screenshot%202027-01-01%20201250.png)
+
+### Mission Control
+Create and manage tasks, track mission progress, and review the full mission list.
+
+![Mission Control task creation](assets/images/Screenshot%202027-01-01%20200106.png)
+![Mission Control mission list](assets/images/Screenshot%202027-01-01%20200115.png)
+
+### Academic Universe
+View academic performance, semester GPA trends, grading scale, course registration, and academic analytics.
+
+![Academic overview](assets/images/Screenshot%202027-01-01%20200153.png)
+![Academic analytics and course registration](assets/images/Screenshot%202027-01-01%20200145.png)
+![Semester history and grading scale](assets/images/Screenshot%202027-01-01%20200133.png)
+
+### Thought Space
+Capture thoughts, organize them, and browse saved notes.
+
+![Thought Space editor](assets/images/Screenshot%202027-01-01%20200226.png)
+![Thought Space saved thoughts](assets/images/Screenshot%202027-01-01%20200239.png)
+
+### Time Navigator
+Add events to your weekly schedule and view your planned time.
+
+![Time Navigator event form](assets/images/Screenshot%202027-01-01%20200204.png)
+![Time Navigator weekly schedule](assets/images/Screenshot%202027-01-01%20200212.png)
