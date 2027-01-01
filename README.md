@@ -9,7 +9,7 @@
 
 ## Overview
 
-ORBIT brings everyday planning and personal progress into one focused interface. It combines task management, academic tracking, weekly scheduling, and a personal notes space in a single browser-based application.
+ORBIT brings everyday planning and personal progress into one focused interface. It combines task management, academic tracking, weekly scheduling, a personal notes space, and long-term personal development tracking in a single browser-based application.
 
 The project is built with plain HTML, CSS, and JavaScript. It does not require a framework, server, package manager, or build process.
 
@@ -45,6 +45,14 @@ The project is built with plain HTML, CSS, and JavaScript. It does not require a
 - Filter scheduled events
 - Track upcoming and completed schedule items
 
+### Future Trajectory
+- Set and track personal goals
+- Record skills and monitor development stages
+- Keep a record of achievements
+- Define and track long-term milestones
+- Write weekly reflections in an Explorer's Log
+- Save all trajectory data in browser localStorage
+
 ## Technology
 
 - **HTML5** for page structure
@@ -71,6 +79,8 @@ No installation or build command is required.
 | `thought-space.js` | Thought Space interactions and note management |
 | `time-navigator.js` | Time Navigator scheduling logic |
 | `time-navigator.css` | Time Navigator styles |
+| `trajectory.js` | Future Trajectory goals, skills, achievements, milestones, and reflections |
+| `trajectory.css` | Future Trajectory styles |
 
 ## Data and privacy
 
